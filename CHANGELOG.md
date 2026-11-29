@@ -2,6 +2,15 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.1384 (2026-11-29)
+
+### Fixed
+
+- A weapon's speed bonus lasts through a death.
+- A player whose connection lost the end of a round still sees the end window and the ranking.
+- A round stays in step when a player leaves it.
+- A spell in flight is drawn where it is after a resync or a rejoin.
+
 ## 0.3.1194 (2026-11-27)
 
 ### Added
