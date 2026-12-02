@@ -6,65 +6,31 @@ What changed in each version of Saga Online, newest first.
 
 ### Added
 
-- A tutorial, started with **Try the tutorial** on the login screen: a round of one's own on Stoneybridge
-  with its monsters, and a window that explains the game a card at a time, from walking and
-  fighting to abilities, items, the shop, chat, rounds and settings, each with things to try.
-- A Settings window, opened from the Escape menu in a round and over the menu screens, and with
-  **K** in a round, in place of the key configuration: tabs for the keys, the mouse, the audio,
-  the display, what a round shows, the account and the game's version. Each choice names the key
-  that changes it in a round.
-- The choices of what a round shows (names, health bars, elements, marking, automatic targeting,
-  the chat), smooth scaling and starting in full screen are kept between starts.
-- Default keys can be restored, a saved login forgotten and automatic updates turned off in the
-  Settings window.
-- An input delay choice in the Settings window's Account tab, kept between starts and taken by
-  each round as it is entered. A bot added to a server plays at the delay its owner had then.
-- Stop server in the lobby of a server started from the Create Game Server screen, and a red
-  cross before its flag in the server list, stop it after asking. Only the game that started it
-  shows them.
-- Each mark before a server's name in the server list has a tooltip.
-- A game server sends its recent log to the game's root server when the root server asks for it.
-- The root server asks a game server for its log when a player who was introduced to it could not
-  reach it, unless the two networks rule that out or the server has gone silent.
-- The game's log says each frame that took a quarter of a second or more, where its time went
-  and the window's state then; a round's figures count them.
+- Tutorial, started from the login screen.
+- Settings window (**K** in a round), in place of the key configuration.
+- Round and display choices are kept between starts.
+- Input delay choice in the Settings window.
+- Stop server, for a server started from the Create Game Server screen.
+- Tooltips for the marks in the server list.
 
 ### Changed
 
-- Full screen (F12) works on every screen: outside a round the menus are shown as large as the
-  screen allows, with no title bar and black beside them. It stays on between the menus and
-  rounds, and Start in full screen applies from the game's start.
+- Full screen (F12) on every screen.
 - The map Ravenford is renamed Stoneybridge.
-- A player turned away or moved out of a round because its connection loses packets is told so,
-  with the share of the server's pings that went unanswered, instead of a round trip.
-- A Mega Monster is hit, and picked by the pointer, anywhere on its picture.
-- A scattered tree or other object stands with its trunk inside its area, and neither it nor its
-  crown lies on a path.
-- Nothing grows on sand: Frostmere's trees and one of Riftholm's stand elsewhere.
-- A map saved, or started on a server, from the Create Game Server screen holds no scatter: each is
-  written out as the objects it placed.
-- The class and method names in the log of a released game read as in the source once decoded.
-- On Windows, the saved login, a bot's key and the language model's key can be read by the
-  player's account alone.
-- The log says why full screen's key was not taken, a save of the key bindings that failed, and
-  an admin or ban list that could not be read.
+- A Mega Monster is hit anywhere on its picture.
+- A player removed for a connection that loses packets is told so.
+- No trees on paths or sand.
 
 ### Fixed
 
-- A player who leaves a round is removed for every other player, also when the server's notice of
-  it is lost on the way.
-- A server created on this machine, and a bot, writes a log of its own at every start; none is
-  written over.
-- The update download checks every length, size and checksum it is told, and a connection that stalls is ended.
-- What the Create Game Server screen says under the description stays where it was scrolled while a model writes a map.
-- A player in a lobby or on a finished round's ranking answers the server's pings at once, and is no longer moved out of a round for its latency there.
-- A player and a bot on its account fetching a server's new map at the same moment both get it; the second no longer fails to join.
-- A bot that enters a running round right behind its player is no longer missing from that player's game for a few seconds.
-- A round entry that fails after the server took the player in returns the player to the server's lobby.
-- The ability bar casts what its selected slot holds: an ability put in the selected slot is cast at once, and an emptied selected slot casts nothing until a slot is chosen.
-- A player moved out of a round for a slow link stays connected in the server's lobby; it was dropped 15 s later.
-- On Windows, a settings, login or key file read while it is being saved is read once the save
-  is done.
+- A player who left a round could stay in the round for the others.
+- A bot joining right behind its player could be missing for a few seconds.
+- A player and its bot could fail to join a server with a new map.
+- A failed round entry left the player outside the server's lobby.
+- The ability bar could cast an ability no longer on it.
+- A player in the lobby could be removed for its latency.
+- A player moved out of a round for a slow link was dropped 15 s later.
+- On Windows, a settings file read while it was being saved could fail.
 
 ## 0.3.1384 (2026-11-29)
 
