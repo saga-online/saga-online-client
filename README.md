@@ -10,8 +10,8 @@ abilities across generated maps. Gain experience points, level up, learn powerfu
    from the [latest release](https://github.com/svalbrecht/saga-online-client/releases/latest).
 3. Double-click it, or run `java -jar saga-client.jar`.
 
-The game keeps itself up to date. Each time it starts, it fetches the latest version from
-the root server.
+The game keeps itself up to date. Each time it starts, it asks the root server for the
+latest version and offers it, or takes it without asking if you choose so.
 
 
 | | |

@@ -17,8 +17,10 @@ The game talks to two kinds of server, which may run on different machines:
   found and which it needs.
 - **The game:** `saga-client.jar` from the [latest release](https://github.com/svalbrecht/saga-online-client/releases/latest).
   It unpacks its data into
-  `~/.saga-online` in your home folder (`%USERPROFILE%\.saga-online` on Windows), and
-  each time it starts it fetches a newer version from the root server if there is one.
+  `~/.saga-online` in your home folder (`%USERPROFILE%\.saga-online` on Windows). Each
+  time it starts, it asks the root server for a newer version and, if there is one, shows
+  what is new and asks whether to update. **Update automatically**, in the Settings
+  window's About tab, takes each new version without asking.
 - **An account** on the root server.
 - **A network that reaches the root server and the game servers.**
 
@@ -26,6 +28,12 @@ The game talks to two kinds of server, which may run on different machines:
 
 Double-click `saga-client.jar`, or run `java -jar saga-client.jar`. Log in, pick a
 game server from the list and press Join.
+
+**New to the game?** Click **Try the tutorial** below the login. It needs no account and no
+server: it starts a round of your own on the map Stoneybridge, with a few monsters, and a
+window that explains the game a card at a time, from walking and fighting to abilities,
+items, the shop, chat, rounds and settings, each with things to try. Leave it with
+**Leave tutorial** on its last card or in the Escape menu.
 
 **On a Mac, the first time:** macOS says the jar is from an unidentified developer and
 will not open it. Open **System Settings → Privacy & Security**, scroll down to the
@@ -46,11 +54,12 @@ then press **Join** to enter the round.
 <a href="images/round.png"><img src="images/round.png" width="400" alt="A round, with your abilities along the top, your figures at the top right, the windows' icons down the right" title="A round, with your abilities along the top, your figures at the top right, the windows' icons down the right"></a>
 </p>
 
-**Keys:** In a round, walk with the **WASD** keys, select abilities with the **1-9** keys and mouse scroll, and use a selected ability with the **E** key. With the mouse, click the ground to walk there, or click an enemy to attack it with the selected ability until it is gone; hold the button down to steer the walk. Press **C** to see your current player stats, and press **F** to see the abilities you can learn. Chat with **G** (global chat - everyone in round) or with **T** (team chat - only team members). **Cmd+=** and **Cmd+-** (**Ctrl** on Windows and Linux) make the game window larger and smaller on every screen, **Cmd+0** returns it to normal size, **Cmd+Shift+P** (**Ctrl+Shift+P**) saves a screenshot on your desktop, and **F12** switches to full screen in a round. **Escape** opens a menu on every screen, to report a problem, configure keys, log out or quit. Press **K** to see all keys.
+**Keys:** In a round, walk with the **WASD** keys, select abilities with the **1-9** keys and mouse scroll (**Q** returns to the previous one), and use a selected ability with the **E** key. To put a learned ability on the ability bar along the top, click a slot of the bar and then the ability in the abilities window (**F**), or right-click the ability there. With the mouse, click the ground to walk there, or click an enemy to attack it with the selected ability until it is gone; hold the button down to steer the walk. Press **C** to see your current player stats, and press **F** to see the abilities you can learn. Chat with **G** (global chat - everyone in round) or with **T** (team chat - only team members). **Cmd+=** and **Cmd+-** (**Ctrl** on Windows and Linux) make the game window larger and smaller on every screen, **Cmd+0** returns it to normal size, **Cmd+Shift+P** (**Ctrl+Shift+P**) saves a screenshot on your desktop, and **F12** switches full screen on and off on every screen (outside a round, the menus are shown as large as the screen allows). **Escape** opens a menu on every screen, to report a problem, open the settings, leave the round or the server, log out or quit. In a round, **K** opens the settings too: the keys and how to change them, the mouse, the audio, the display (with **Start in full screen**), what a round shows, your account and the game's version. Each choice names the key that changes it in a round.
 
 **Power and Focus:** A character's two stats. Power makes weapon strikes stronger, and Focus
 makes abilities stronger. Deeper abilities need a minimum of both before they can be learned.
-You raise them with the skill points you get as you level up, in the stats window (**C**).
+You raise them, and your maximum health, with the skill points you get as you level up, in
+the stats window (**C**).
 
 Every window's title bar has an ![i](images/info-icon.png) (on left end) that shows what the window does and how to use it.
 
@@ -78,7 +87,7 @@ level of the character killed, so a kill of a level 4 player scores 4.
 | **Team Deathmatch** | The players play in teams, 2 to 4 of them. | The team whose players together have the most score, with the same tie-breaks as in Deathmatch. |
 | **Domination** | Teams fight for the map's capture points. A team takes a point when one of its players stands on it for 5 seconds while no player of another team is there. If two teams stand on a point, it does not change hands. Every point a team holds earns it one point a second. Capture points are shown only in this mode. | The team with the most points. |
 | **Capture the Flag** | Each team's flag stands at its base. A player takes another team's flag by walking into it, and scores a capture by carrying it to their own base while their own flag is there. A player who dies, leaves or changes team drops the flag where they stand. A player of the flag's team returns it home by walking into it, and a dropped flag that nobody touches goes home after 15 seconds. | The team with the most captures when the time is up. |
-| **Monster Attack** | Every player is on one team, against monsters that come out of the map's monster homes. Each monster hunts a player, preferring players that fewer monsters are hunting, and monsters come faster as the round goes on. Some are Mega Monsters, which are larger, more powerful, and give more experience points. Each monster killed scores a point for the team. | The team, if it survives until the time is up. It loses as soon as its deaths reach **Deaths per player** times the number of players, and the round then ends at once. |
+| **Monster Attack** | Every player is on one team, against monsters that come out of the map's monster homes. Each monster hunts a player, preferring players that fewer monsters are hunting, and monsters come faster as the round goes on. Some are Mega Monsters, which are twice the size, more powerful, and give more experience points. A Mega Monster can be hit and clicked anywhere on its picture. Each monster killed scores a point for the team. | The team, if it survives until the time is up. It loses as soon as its deaths reach **Deaths per player** times the number of players, and the round then ends at once. |
 
 ## Adding bots
 
@@ -150,8 +159,10 @@ it. The game remembers your choice for the next server you create. [Recorded pla
 data](recording.md) says what is recorded, why, where it is kept and whom to ask.
 
 Press **Create server** when you are happy with both. The game server runs as long as your
-game does, and stops when you quit. Its log is in `~/.saga-online/logs/`, named
-`server-<port>.log`.
+game does, and stops when you quit. To stop it sooner, press **Stop server** in its lobby, or
+the red cross before its flag in the server list. The game asks first, then disconnects everyone on
+the server and takes it off the list. Its log is in `~/.saga-online/logs/`, one for each
+server you create, named `server-<date>-<time>-<port>.log`; the newest twenty are kept.
 
 - **Players at home** join your server through the game, with no port opened on your
   router. Players on networks such as a university's need your server's port (UDP 31100
@@ -173,8 +184,7 @@ you it.
 
 A game server uses one UDP port, for the game and the round's map alike, which these
 commands cannot test. The game's log in `~/.saga-online/logs/` names every server it
-tried, with its address and port, for example *Game server at 192.168.0.6:30100 did not
-answer*.
+tried, with its address and port.
 
 On Windows, in PowerShell:
 
@@ -196,18 +206,23 @@ nc -vz -w 3 <root address> 30001
   192.168. belongs to a private network, which you reach only from inside it or over its
   VPN. A machine may ignore the ping and still serve the game, so go by the port.
 - **30001 answers, but a game server does not:** the root server is reachable and the
-  game server is not. It is down, or its port is filtered. Send the log's line to whoever
-  runs the game server.
+  game server is not. It is down, or its port is filtered. Send the log's lines on it to
+  whoever runs the game server.
 
 ## When the game stutters
 
 Every player's game steps the round in lockstep. It waits for the other players' moves
 for the next tick before it steps it, and a move has one tick (50 ms) to arrive. On a
 slow link -- a VPN, or a Wi-Fi loaded by a video meeting on the same computer -- moves
-arrive late and the game waits several times a minute, which feels like stutter. To give the moves more time, put a file `saga-client.properties` beside the jar holding the
-line `inputdelay=2`, or `inputdelay=3` on a bad link. From a terminal,
-`java -Dsaga.inputdelay=2 -jar saga-client.jar` does the same. The cost is that your own keys
-take effect that many ticks later, 100 ms later at a delay of 2. The game notes in its log when the link is too slow for the setting,
+arrive late and the game waits several times a minute, which feels like stutter. To give the
+moves more time, raise **Input delay** in the Settings window's Account tab, to 2, or 3 on a bad
+link. It helps when the players you play with over that link raise it too: one player left at 1
+can make every game in the round stutter. It is kept between starts and applies from the next
+round you enter. A bot you add plays
+at the delay you had when you added it. A file `saga-client.properties` beside the jar holding
+the line `inputdelay=2`, or `java -Dsaga.inputdelay=2 -jar saga-client.jar` from a terminal, sets
+it for that start instead, and the choice in Settings cannot be changed then. The cost is that
+your own keys take effect that many ticks later, 100 ms later at a delay of 2. The game notes in its log when the link is too slow for the setting,
 which a problem report carries to the developers.
 
 ### On a Mac on Wi-Fi
