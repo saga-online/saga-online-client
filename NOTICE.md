@@ -19,5 +19,4 @@ The game includes **JOrbis** and **JOgg** (Copyright (C) 2000 ymnk, JCraft, Inc.
 decode its Ogg Vorbis sounds. They are free software under the GNU Library General
 Public License, version 2 or later: they may be redistributed and changed under its
 terms, and they come with no warranty. Their source is published by JCraft at
-<http://www.jcraft.com/jorbis/>; the classes are in `saga-client.jar` under
-`com/jcraft/`, where they can be replaced with another build of the same library.
+<http://www.jcraft.com/jorbis/>.

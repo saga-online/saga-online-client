@@ -2,6 +2,22 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.1742 (2026-12-05)
+
+### Added
+
+- The login screen links to the account page of the game's new website, saga-online.app.
+
+### Changed
+
+- The tutorial's player is named Player.
+- The login screen's invitation is reworded and as wide as the login form.
+
+### Fixed
+
+- Full screen could open on another screen than the window's.
+- A Monster Attack replay shows its monsters.
+
 ## 0.3.1644 (2026-12-02)
 
 ### Added

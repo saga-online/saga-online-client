@@ -15,7 +15,7 @@ The game talks to two kinds of server, which may run on different machines:
 - **Java 21 or newer.** On Windows and macOS, [Adoptium](https://adoptium.net) has
   installers ("Temurin 21"). If your computer has an older Java, the game says which it
   found and which it needs.
-- **The game:** `saga-client.jar` from the [latest release](https://github.com/svalbrecht/saga-online-client/releases/latest).
+- **The game:** `saga-client.jar` from the [latest release](https://github.com/saga-online/saga-online-client/releases/latest).
   It unpacks its data into
   `~/.saga-online` in your home folder (`%USERPROFILE%\.saga-online` on Windows). Each
   time it starts, it asks the root server for a newer version and, if there is one, shows
@@ -275,6 +275,6 @@ A report carries:
 
 A report reaches the people running the game, but there is no way to answer it. To
 describe a problem, follow it up or suggest something, open an issue in
-[the downloads repository's Issues](https://github.com/svalbrecht/saga-online-client/issues). If you
+[the downloads repository's Issues](https://github.com/saga-online/saga-online-client/issues). If you
 sent a report from the game, say roughly when, so the two can be matched. Problems with the
 RL package (pysaga) belong in [its own Issues](https://github.com/ntu-agents/pysaga/issues).

@@ -1,13 +1,13 @@
 <p align="center"><img src="docs/logo.png" alt="Saga Online" width="278"></p>
 
-A 2D top-down multiplayer action-RPG developed in Java. Warriors and magicians fight with weapons and
-abilities across generated maps. Gain experience points, level up, learn powerful abilities, and trade equipment in shops. Five elements (Neutral, Earth, Fire, Ice, Wind - the orbs in the logo) run through the abilities and weapons: Earth beats Fire, Fire beats Ice, Ice beats Wind, and Wind beats Earth. Game modes include Deathmatch, Team Deathmatch, Domination, Monster Attack, and Capture the Flag. Join a game server or start your own server from the game.
+A 2D multiplayer action-RPG developed in Java. Warriors and magicians fight with weapons and
+abilities across generated maps. Gain experience points, level up, learn new abilities, and trade equipment in shops and with other players. Five elements (Neutral, Earth, Fire, Ice, Wind - the orbs in the logo) run through the abilities and weapons: Earth beats Fire, Fire beats Ice, Ice beats Wind, and Wind beats Earth. Game modes include Deathmatch, Team Deathmatch, Domination, Monster Attack, and Capture the Flag. Join a game server or start your own server from the game.
 
 ## Play
 
 1. Install Java 21 or newer ([Adoptium](https://adoptium.net) has installers).
-2. Download [saga-client.jar](https://github.com/svalbrecht/saga-online-client/releases/latest/download/saga-client.jar)
-   from the [latest release](https://github.com/svalbrecht/saga-online-client/releases/latest).
+2. Download [saga-client.jar](https://github.com/saga-online/saga-online-client/releases/latest/download/saga-client.jar)
+   from the [latest release](https://github.com/saga-online/saga-online-client/releases/latest).
 3. Double-click it, or run `java -jar saga-client.jar`.
 
 The game keeps itself up to date. Each time it starts, it asks the root server for the
@@ -25,7 +25,7 @@ latest version and offers it, or takes it without asking if you choose so.
 If you experience any problems while playing the game (such as a crash, game out of sync, something looking wrong), please send a report from the game: press ESC key, then click **Report a problem**. The report carries the game's logs and a recording of the round, as [docs/playing.md](docs/playing.md#reporting-a-problem) explains.
 
 Feel free to post suggestions or other issues in this repository's
-[Issues](https://github.com/svalbrecht/saga-online-client/issues).
+[Issues](https://github.com/saga-online/saga-online-client/issues).
 
 ## Train agents to play the game
 
@@ -36,3 +36,9 @@ If you would like to learn more about MARL, and AI research in general, check ou
 
 * [Multi-Agent Reinforcement Learning: Foundations and Modern Approaches](https://www.marl-book.com/) (MIT Press, free download)
 * [Becoming an AI Researcher: Practical Advice for Graduate Students](https://phd-in-ai.com/) (Cambridge University Press)
+
+<p>
+  <a href="https://www.marl-book.com/"><img src="docs/books/marl-book-cover.jpg" alt="Multi-Agent Reinforcement Learning: Foundations and Modern Approaches" height="240"></a>
+  &nbsp;
+  <a href="https://phd-in-ai.com/"><img src="docs/books/aiphd-book-cover.jpg" alt="Becoming an AI Researcher: Practical Advice for Graduate Students" height="240"></a>
+</p>
