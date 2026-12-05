@@ -2,6 +2,13 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.1754 (2026-12-05)
+
+### Added
+
+- Hindi, in the game and on the website.
+- Settings has a choice to show or hide the HUD.
+
 ## 0.3.1742 (2026-12-05)
 
 ### Added
