@@ -2,8 +2,8 @@
 
 Copyright 2006-2026 Stefano V. Albrecht. All rights reserved.
 
-**Saga Online** is not open source. `saga-client.jar` may be downloaded and played; its
-code, pictures and sounds may not be extracted, sold or published apart from it.
+**Saga Online** is not open source. The terms under which it may be used are in
+[LICENSE.md](LICENSE.md). This file names the work of others that the game includes.
 
 The game's pictures and sounds are used under the licences of the artists who made them.
 Those licences let the game use and change them, and do not let anybody sell or publish
@@ -18,5 +18,5 @@ ask. With thanks to:
 The game includes **JOrbis** and **JOgg** (Copyright (C) 2000 ymnk, JCraft, Inc.), which
 decode its Ogg Vorbis sounds. They are free software under the GNU Library General
 Public License, version 2 or later: they may be redistributed and changed under its
-terms, and they come with no warranty. Their source is published by JCraft at
-<http://www.jcraft.com/jorbis/>.
+terms, and they come with no warranty. The licence's text is in
+[LICENSE-LGPL-2.0.txt](LICENSE-LGPL-2.0.txt).

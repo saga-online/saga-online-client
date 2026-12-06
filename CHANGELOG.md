@@ -2,6 +2,13 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.1796 (2026-12-06)
+
+### Added
+
+- A bot can play a policy trained to act by clicks.
+- The game has a licence, LICENSE.md, which the jar carries too.
+
 ## 0.3.1754 (2026-12-05)
 
 ### Added

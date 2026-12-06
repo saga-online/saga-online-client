@@ -18,6 +18,7 @@ latest version and offers it, or takes it without asking if you choose so.
 | --- | --- |
 | [docs/playing.md](docs/playing.md) | installing and playing, accounts, connection problems, reporting a problem |
 | [docs/ADMIN_COMMANDS.md](docs/ADMIN_COMMANDS.md) | the commands of a game server's administrators |
+| [LICENSE.md](LICENSE.md) | the terms of use of the game |
 | [NOTICE.md](NOTICE.md) | the licences of what the game is made of |
 
 ## Reporting problems
