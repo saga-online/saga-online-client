@@ -5,7 +5,7 @@ recorded, where it is kept, and how to have your recordings removed.
 
 ## Which servers record
 
-Only servers that say so. A server that records is marked with a disk icon in the server
+Only servers that say so. The servers run by the game's team record every round. A server that records is marked with a disk icon in the server
 list, and its tooltip reads *Server records game data*. The first time you join such
 a server, the game asks whether you agree to your play being recorded. If you say no, you
 are not joined, and nothing is recorded. Servers without the icon record nothing.

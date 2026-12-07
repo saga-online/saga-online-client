@@ -2,7 +2,7 @@
 
 Copyright 2006-2026 Stefano V. Albrecht. All rights reserved.
 
-These terms cover the Saga Online game client, `saga-client.jar`, and everything it
+These terms cover the Saga Online game client, `saga-online.jar`, and everything it
 contains -- together "the Game" -- and the documents in this repository. The assets and
 libraries of others that the Game includes stay under their own licences, listed in
 [NOTICE.md](NOTICE.md), and for that work those licences come first.

@@ -6,9 +6,9 @@ abilities across generated maps. Gain experience points, level up, learn new abi
 ## Play
 
 1. Install Java 21 or newer ([Adoptium](https://adoptium.net) has installers).
-2. Download [saga-client.jar](https://github.com/saga-online/saga-online-client/releases/latest/download/saga-client.jar)
+2. Download [saga-online.jar](https://github.com/saga-online/saga-online-client/releases/latest/download/saga-online.jar)
    from the [latest release](https://github.com/saga-online/saga-online-client/releases/latest).
-3. Double-click it, or run `java -jar saga-client.jar`.
+3. Double-click it, or run `java -jar saga-online.jar`.
 
 The game keeps itself up to date. Each time it starts, it asks the root server for the
 latest version and offers it, or takes it without asking if you choose so.

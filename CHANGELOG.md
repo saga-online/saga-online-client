@@ -2,6 +2,13 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.1814 (2026-12-07)
+
+### Changed
+
+- The official servers record their rounds.
+- The game's file is now saga-online.jar.
+
 ## 0.3.1796 (2026-12-06)
 
 ### Added

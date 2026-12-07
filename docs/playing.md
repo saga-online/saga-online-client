@@ -15,7 +15,7 @@ The game talks to two kinds of server, which may run on different machines:
 - **Java 21 or newer.** On Windows and macOS, [Adoptium](https://adoptium.net) has
   installers ("Temurin 21"). If your computer has an older Java, the game says which it
   found and which it needs.
-- **The game:** `saga-client.jar` from the [latest release](https://github.com/saga-online/saga-online-client/releases/latest).
+- **The game:** `saga-online.jar` from the [latest release](https://github.com/saga-online/saga-online-client/releases/latest).
   It unpacks its data into
   `~/.saga-online` in your home folder (`%USERPROFILE%\.saga-online` on Windows). Each
   time it starts, it asks the root server for a newer version and, if there is one, shows
@@ -26,7 +26,7 @@ The game talks to two kinds of server, which may run on different machines:
 
 ## Starting
 
-Double-click `saga-client.jar`, or run `java -jar saga-client.jar`. Log in, pick a
+Double-click `saga-online.jar`, or run `java -jar saga-online.jar`. Log in, pick a
 game server from the list and press Join.
 
 **New to the game?** Click **Try the tutorial** below the login. It needs no account and no
@@ -37,8 +37,8 @@ items, the shop, chat, rounds and settings, each with things to try. Leave it wi
 
 **On a Mac, the first time:** macOS says the jar is from an unidentified developer and
 will not open it. Open **System Settings → Privacy & Security**, scroll down to the
-message about `saga-client.jar`, and click **Open Anyway**. Or run
-`xattr -d com.apple.quarantine saga-client.jar` in Terminal, in the jar's folder. You only
+message about `saga-online.jar`, and click **Open Anyway**. Or run
+`xattr -d com.apple.quarantine saga-online.jar` in Terminal, in the jar's folder. You only
 need to do this once, since the game's own updates are not blocked.
 
 <p>
@@ -219,8 +219,8 @@ moves more time, raise **Input delay** in the Settings window's Account tab, to 
 link. It helps when the players you play with over that link raise it too: one player left at 1
 can make every game in the round stutter. It is kept between starts and applies from the next
 round you enter. A bot you add plays
-at the delay you had when you added it. A file `saga-client.properties` beside the jar holding
-the line `inputdelay=2`, or `java -Dsaga.inputdelay=2 -jar saga-client.jar` from a terminal, sets
+at the delay you had when you added it. A file beside the jar named like it, ending
+`.properties` (`saga-online.properties` beside `saga-online.jar`), holding the line `inputdelay=2`, or `java -Dsaga.inputdelay=2 -jar saga-online.jar` from a terminal, sets
 it for that start instead, and the choice in Settings cannot be changed then. The cost is that
 your own keys take effect that many ticks later, 100 ms later at a delay of 2. The game notes in its log when the link is too slow for the setting,
 which a problem report carries to the developers.
