@@ -2,6 +2,20 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.1822 (2026-12-07)
+
+### Added
+
+- Email updates, chosen on the account page.
+- Every email update ends with a link that stops them.
+
+### Changed
+
+- An account plays once its email is confirmed.
+- An account not confirmed within 7 days is removed.
+- A new email address replaces the old one once it is confirmed.
+- A deleted account's name becomes free again.
+
 ## 0.3.1814 (2026-12-07)
 
 ### Changed
