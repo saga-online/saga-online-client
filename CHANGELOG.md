@@ -2,6 +2,12 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.1829 (2026-12-08)
+
+### Changed
+
+- The login note for an account not yet confirmed links to the account page.
+
 ## 0.3.1822 (2026-12-07)
 
 ### Added
