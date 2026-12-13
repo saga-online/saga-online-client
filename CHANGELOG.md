@@ -2,6 +2,19 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.2432 (2026-12-13)
+
+### Changed
+
+- Bots cast, buy and use items on the same tick as a player's order would.
+- Each Monster Attack round spawns its monsters in an order of its own.
+- Abilities that land at the same moment act together.
+- A character pulled twice at once walks one straight line.
+- A character thrown along a wall's edge no longer takes the crash's damage many times at once.
+- A replay with a trained bot whose file has changed since is refused, naming the file.
+- A replay's jump shows the fire, wind and opening bursts of the area spells running.
+- A replay shows each character in the same look every time it is watched.
+
 ## 0.3.1829 (2026-12-08)
 
 ### Changed

@@ -152,9 +152,9 @@ game asks for the model's provider and your API key, and keeps them on your comp
 only; **LLM** beside Generate changes them later. Generating takes a minute or more;
 **Stop** cancels it.
 
-**Record play data**, beside Create server, makes the server record its rounds for research.
+**Record play data**, beside Create server, makes the server record its rounds for AI research.
 Every player's moves and choices may be published, under a pseudonym and without chat, as
-a dataset for training game-playing agents. Such a server is marked with a disk icon
+a dataset for training AI agents to play the game. Such a server is marked with a disk icon
 in the server list, and every player, you included, is asked to agree before joining
 it. The game remembers your choice for the next server you create. [Recorded play
 data](recording.md) says what is recorded, why, where it is kept and whom to ask.
