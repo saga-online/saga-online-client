@@ -2,6 +2,17 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.2505 (2026-12-15)
+
+### Added
+
+- The client films replays for pySaga's videos.
+
+### Changed
+
+- A cast goes through as soon as its ability shows ready on the bar.
+- A cast refused for its target's distance or sight says why during a cooldown too.
+
 ## 0.3.2432 (2026-12-13)
 
 ### Changed
