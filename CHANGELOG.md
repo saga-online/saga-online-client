@@ -2,6 +2,13 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.2513 (2026-12-16)
+
+### Fixed
+
+- A round window reopened quickly keeps updating.
+- The resync box no longer stays hidden through a resync.
+
 ## 0.3.2505 (2026-12-15)
 
 ### Added
