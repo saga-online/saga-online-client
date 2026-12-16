@@ -2,6 +2,12 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.2531 (2026-12-16)
+
+### Changed
+
+- The login screen's panes sit a little higher.
+
 ## 0.3.2528 (2026-12-16)
 
 ### Added
