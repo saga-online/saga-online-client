@@ -2,6 +2,16 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.2528 (2026-12-16)
+
+### Added
+
+- An official server for each mode, named by its mode.
+
+### Changed
+
+- The official servers play a new map each round, one made for their mode.
+
 ## 0.3.2513 (2026-12-16)
 
 ### Fixed
