@@ -2,6 +2,22 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.2600 (2026-12-19)
+
+### Changed
+
+- The server list's invitation to create a server shows until the list is full.
+- A capture point's progress bar has a black border.
+- Team markers are flat, half-transparent ellipses at the feet.
+- Pointing at a player shows its team marker.
+- Monsters show no team marker.
+
+### Fixed
+
+- A Mega Monster's death is drawn at its size.
+- A replay plays a capture's count and its take.
+- A replay shows an item used, with its picture and sound.
+
 ## 0.3.2531 (2026-12-16)
 
 ### Changed
