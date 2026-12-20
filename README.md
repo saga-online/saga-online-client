@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/logo.png" alt="Saga Online" width="278"></p>
 
 A 2D multiplayer action-RPG developed in Java. Warriors and magicians fight with weapons and
-abilities across generated maps. Gain experience points, level up, learn new abilities, and trade equipment in shops and with other players. Five elements (Neutral, Earth, Fire, Ice, Wind - the orbs in the logo) run through the abilities and weapons: Earth beats Fire, Fire beats Ice, Ice beats Wind, and Wind beats Earth. Game modes include Deathmatch, Team Deathmatch, Domination, Monster Attack, and Capture the Flag. Join a game server or start your own server from the game.
+abilities across generated maps. Gain experience points, level up, learn new abilities, and trade equipment in shops and with other players. Five elements (Neutral, Earth, Fire, Ice, Wind - the orbs in the logo) run through the abilities and weapons: Earth beats Fire, Fire beats Ice, Ice beats Wind, and Wind beats Earth. Game modes include Deathmatch, Team Deathmatch, Domination, Capture the Flag, and Monster Attack. Join a game server or start your own server from the game.
 
 ## Play
 

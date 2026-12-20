@@ -2,6 +2,21 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.2626 (2026-12-20)
+
+### Changed
+
+- Spending a skill point plays a sound and shows the raise over the character.
+- Right-clicking an ability not yet learned learns it and puts it in the next free slot.
+- Learning an ability plays a sound.
+- Capture the Flag flags stand in their team's oval.
+- A scored flag fades out over its scorer.
+- Monsters have a red health bar and purple marks.
+- Players and monsters fade in with a ring when they appear.
+- Clicking the mini map walks there.
+- Marks of characters out of view stand at the nearest edge of the screen.
+- The tutorial has a card on the map.
+
 ## 0.3.2600 (2026-12-19)
 
 ### Changed
