@@ -2,6 +2,24 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.2684 (2026-12-22)
+
+### Added
+
+- Weather passes over the maps: clouds, fog, rain, thunderstorms and snow (Settings, Display).
+- Rain and thunder are heard.
+
+### Changed
+
+- A player whose chosen capture point was lost comes back there again once the team retakes it.
+- Moving water is less bright.
+
+### Fixed
+
+- A captured point's flag takes its team's colour in replays.
+- The enlarged window is filled to its edges, with no black border left beside the picture.
+- A river's bank runs on under a footbridge, with no strip of sand at its ends.
+
 ## 0.3.2626 (2026-12-20)
 
 ### Changed
