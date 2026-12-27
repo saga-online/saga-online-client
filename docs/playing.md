@@ -20,7 +20,9 @@ The game talks to two kinds of server, which may run on different machines:
   `~/.saga-online` in your home folder (`%USERPROFILE%\.saga-online` on Windows). Each
   time it starts, it asks the root server for a newer version and, if there is one, shows
   what is new and asks whether to update. **Update automatically**, in the Settings
-  window's About tab, takes each new version without asking.
+  window's About tab, takes each new version without asking. In a version such as
+  `0.3.2684`, the middle number rises when the rules or the balance of the game change. The
+  last number is a build number.
 - **An account**, made on the [account page](https://saga-online.app/account/). It plays once
   you open the link it mails to your email.
 - **A network that reaches the root server and the game servers.**

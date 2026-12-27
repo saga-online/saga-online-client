@@ -2,6 +2,24 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.3.2713 (2026-12-27)
+
+### Added
+
+- The tutorial has a card to play each of Domination, Capture the Flag and Monster Attack.
+
+### Changed
+
+- The sound of learning an ability plays only when a player first gets an element.
+- Cloudy weather has fewer and lighter clouds.
+- The minimap marks a chosen capture point with a star beside its number.
+- The minimap shows each team's flag larger and with a tooltip.
+- Bots no longer show the sleep bubble.
+
+### Fixed
+
+- A trained bot no longer drops out of a Monster Attack round when a monster changes its target.
+
 ## 0.3.2684 (2026-12-22)
 
 ### Added
