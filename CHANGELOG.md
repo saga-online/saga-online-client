@@ -2,6 +2,59 @@
 
 What changed in each version of Saga Online, newest first.
 
+## 0.4.3093 (2026-12-31)
+
+### Added
+
+- A player who comes back to life is protected for 3 seconds, or until their first attack.
+- A protected player is drawn pale.
+- Add bot offers a Champion bot of a chosen element, which learns abilities and goes for points and flags.
+- Campfires and torches light the ground round them in rain, snow and thunderstorms.
+- Six new maps: Ashring, Glassmere, Longspan, Quartermoot, Deepgate and Millrace.
+
+### Changed
+
+- The login screen and the server list stand on one of eight moving scenes, another at each start.
+- The logo is drawn anew.
+- The buttons of the menus and dialogs have a new look.
+- The chicken, the dog, the sheep, the slimes and the skeleton are drawn more cleanly.
+- In a Deathmatch only Guard bots are on their owner's side.
+- A player's kills of their own bots no longer count in the statistics or the league.
+- A damaging shot holds whoever shoots it still for half its cooldown.
+- Earth Aura takes 15, 25 and 35% off a hit.
+- Wind Draft and Wind Pressure move a target as fast along a diagonal as straight.
+- Wind Draft pulls 50 pixels a second on both levels.
+- Shockwave does damage besides its throw and recharges in 4 seconds.
+- Ball Lightning recharges in 5 seconds and flies faster.
+- Explosion recharges in 2, 2.5 and 3 seconds.
+- Earthquake does 135, 175 and 220% damage and recharges in 4, 4.5 and 5 seconds.
+- Fire Run recharges in 2 seconds, and only one runs at a time.
+- Fire 3 does 275% damage.
+- Each Spring and Drain has one level, 10 seconds long, and is the third ability of its row.
+- An ability's Duration is the time it really lasts.
+- The ability window is centred.
+- Chain Explosion burns along the line it was cast in, even when its caster is thrown.
+- Bots no longer walk onto Longreach's bounce stones.
+- Bots use Riftholm's teleporters to reach each other.
+- A click to walk no longer sends a character to and fro on one spot.
+- Bots and monsters no longer weave between two directions as they walk.
+- A stone wall running north and south no longer shows a grey strip along its inner edge.
+- A click to walk no longer crosses a bounce stone or teleporter beside its way.
+- A click on a bounce stone no longer walks back to it after the throw.
+- A click on an enemy leads through a teleporter where no other way does.
+- The tutorial begins with clear weather.
+- The clouds of cloudy weather are lighter still.
+- Add bot, Load map and the file window cannot be made smaller than they open.
+- The Load a map window shows a map's large picture only over its small picture, with no grey edges.
+- Dirt, sand and snow have rounded edges beside most other grounds.
+- Ground beside a pit no longer shows a green edge, nor ice beside a chasm a white one.
+
+### Fixed
+
+- Join enters the next round from a lobby that stayed open past a round's end.
+- The lobby's mini map no longer shows the ring of the last round's walk.
+- F12 works while a dialog is open.
+
 ## 0.3.2713 (2026-12-27)
 
 ### Added

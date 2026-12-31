@@ -80,6 +80,8 @@ as a side reaches it. When the round ends, a window shows who won, the round's b
 players and your own figures.
 
 A character that dies comes back 6 seconds later at its spawn point, with full health.
+For 3 seconds nothing an enemy or a monster does harms it, and it is drawn pale. The
+protection ends at once when the character attacks or takes a flag.
 You choose where you come back by clicking a spawn point on the lobby's map, or in a
 round on the map window (**M**). In every mode, a kill scores the
 level of the character killed, so a kill of a level 4 player scores 4.
@@ -98,16 +100,20 @@ In a lobby, **Add bot** adds a bot of yours to the server. You choose the bot, i
 look, and (where the bot allows) its team, its spawn point and whether it joins and leaves
 the round with you or stays without you.
 
-The game comes with built-in bots. The **Guard bot**, for example, stays near you and fights
-the enemies that come near you. The window says what each bot does. You can also add trained
+The game comes with built-in bots. The **Champion bot** plays the whole game. It learns abilities,
+spends its points, heals itself and buys healing items. In Domination it goes for the points,
+in Capture the Flag for the flags. You choose its **Element** with the arrows: earth, fire, ice or
+wind. The element and the type decide how it fights. The other bots have no element of their own
+and are easier to beat. The **Guard bot**, for example,
+stays near you and fights the enemies that come near you. The window says what each bot does. You can also add trained
 policies (`.policy` files; see [the RL tutorial](https://github.com/ntu-agents/pysaga/blob/main/docs/rl-quickstart.md)
 to train one). The game lists the policy files in `~/.saga-online/policies` with what each
 plays; one that cannot play on this server is greyed, with the reason.
 
 A bot plays under your account, named after you with `#1`, `#2` and so on, and leaves when
 your game ends. Remove one earlier with the red cross after its name in the lobby's player
-list. In a Deathmatch, you and your bots never hurt each other. On a server that lets in no
-bots, Add bot is greyed.
+list. In a Deathmatch, a Guard bot stays on your side, and every other bot fights everyone, you
+included. On a server that lets in no bots, Add bot is greyed.
 
 ## Starting your own game server
 
